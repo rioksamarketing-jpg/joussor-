@@ -1,0 +1,5 @@
+import { StaticWorkPage } from "@/components/ApiViews";
+
+export default function Page() {
+  return <StaticWorkPage title="إنشاء فرصة تدريب" />;
+}

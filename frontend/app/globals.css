@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  background: #f7f9fb;
+  color: #191c1e;
+  font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.rtl-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.rtl-scroll::-webkit-scrollbar-thumb {
+  background: #c5c5d3;
+  border-radius: 999px;
+}
